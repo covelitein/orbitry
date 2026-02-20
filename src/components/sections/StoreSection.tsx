@@ -13,7 +13,7 @@ const products = [
             "A balanced daily driver with advanced monitoring and a clean, calm interface.",
         price: 399,
         originalPrice: 499,
-        image: "/watchhand.svg",
+        image: "/p1.png",
         rating: 4.9,
         reviews: 2847,
         features: ["12-Lead ECG", "SpO₂ 24/7", "14-Day Battery"],
@@ -26,7 +26,7 @@ const products = [
             "A refined model built for comfort, style, and consistent daily tracking.",
         price: 449,
         originalPrice: 549,
-        image: "/watchhand.svg",
+        image: "/p2.png",
         rating: 4.8,
         reviews: 1923,
         features: ["Smart ECG", "Stress Monitor", "Rose Gold"],
@@ -40,7 +40,7 @@ const products = [
             "Simple tracking for heart, sleep, and activity—lightweight and easy to use.",
         price: 349,
         originalPrice: 429,
-        image: "/watchhand.svg",
+        image: "/p3.png",
         rating: 4.7,
         reviews: 3412,
         features: ["Heart Rate", "Sleep Track", "7-Day Battery"],
@@ -84,9 +84,9 @@ export function StoreSection() {
                                 <Image
                                     src={product.image}
                                     alt={product.name}
-                                    width={220}
-                                    height={220}
-                                    className="relative z-10 object-contain h-full w-auto max-w-[220px] opacity-95"
+                                    width={300}
+                                    height={300}
+                                    className="relative z-10 object-contain h-full w-auto max-w-[300px] opacity-95"
                                 />
                             </div>
 
